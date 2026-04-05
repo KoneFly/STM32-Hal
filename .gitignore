@@ -1,5 +1,6 @@
-# Keil MDK 编译产物
+# Keil MDK 编译产物（输出目录与项目同名）
 MDK-ARM/build/
+MDK-ARM/test/
 MDK-ARM/DebugConfig/
 MDK-ARM/*.lst
 MDK-ARM/*.uvguix.*
