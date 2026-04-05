@@ -1,0 +1,10 @@
+# Keil MDK 编译产物
+MDK-ARM/build/
+MDK-ARM/DebugConfig/
+MDK-ARM/*.lst
+MDK-ARM/*.uvguix.*
+# Keil 自动下载的 CMSIS 库（本地生成，无需提交）
+MDK-ARM/.cmsis/
+
+# spec-workflow 模板（与项目代码无关）
+.spec-workflow/
